@@ -1,4 +1,4 @@
-### Projekt Šichtovník
+### Projekt Šichtovník A.K.A. Shiftify
 
 Šichtovník je projekt předmětu BI-SP2 na FIT ČVUT. Jedná se o aplikaci pro OS Android jejímž účelem je zlepšít svolávání týmu dobrovolných hasičů k akci.
 
