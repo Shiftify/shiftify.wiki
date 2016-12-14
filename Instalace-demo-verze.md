@@ -1,5 +1,5 @@
 # Chcete si aplikaci vyzkoušet?
-Pokus máte zájem o vyzkoušení testovací verze Shiftify, můžete si stáhnout .apk soubor a nainstalovat si aplikaci do mobilu ručně.
+Pokus máte zájem o vyzkoušení demo verze Shiftify, můžete si stáhnout .apk soubor a nainstalovat si aplikaci do mobilu ručně.
 
 ## Ke stažení
 Aplikace je dostupná ke stažení na Google Drive jako .apk soubor.
