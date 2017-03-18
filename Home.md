@@ -7,5 +7,11 @@ Mimo jiné aplikace umožňuje spravovat osoby a zaměstnance, jejich pracovní 
 Autoři:
 
 * Lukáš Komárek
+* Ilia Liferov
+* Ondřej Marek
+* Jiří Borský
+
+Bývalí autoři:
+
 * Vojtěch Mach
 * Petr Panský
