@@ -12,4 +12,5 @@ The same data model, only without showing the responsibility of db managers.
 
 ![Less described data model](https://cloud.githubusercontent.com/assets/13681911/21062992/ae4fbb7e-be53-11e6-8e2b-a11f5a776364.png)
 
-## Usecase diagram
+### Usecase diagram
+![](file:///C:/Users/Zubak/Desktop/activityDiagram.PNG)
